@@ -21,5 +21,5 @@ Beginning at 0x60, is the map tile data. Each tile is 2 bytes (1 word)
 `00 00 00 1A 1B 00 00 00 00 00 00 00 1E 1F 00 00 ................`  
 `63 66 65 64 00 13 00 0F 00 30 31 02 00 00 01 00 cfed.....01.....`  
 
-Map is 0x13 by 0x0F tiles, using junbase.blk and junsub0.blk
+> Map is 0x0013 by 0x000F tiles, using junbase.blk and junsub0.blk
 
