@@ -6,8 +6,8 @@ The header occupies 0x60 bytes, from offset 0x00 to 0x5F.
 Beginning at 0x60, is the map tile data. Each tile is 2 bytes (1 word)  
 
 ###Known Offsets
-> 0x00: Base Sprite/Tile Data Filename (0x0B Bytes)
-> 0x10: Sub Sprite/Tile Data Filename (0x0B Bytes)
+> 0x00: Base Sprite/Tile Data Filename (0x0B Bytes)  
+> 0x10: Sub Sprite/Tile Data Filename (0x0B Bytes)  
 > 0x50: 'CFED' (4 bytes) - Editor Tag?  
 > 0x54: Map Width (2 bytes)  
 > 0x56: Map Height (2 bytes)  
