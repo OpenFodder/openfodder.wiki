@@ -1,7 +1,6 @@
 Sprite Types (field_18 of a sprite)
 
-`
-00 Player Troop  
+> 00 Player Troop  
 05 Enemy Troop  
 06 Bullet  
 14 Tree  
