@@ -5,20 +5,15 @@ Sprite Types (field_18 of a sprite)
 05 Enemy Troop  
 06 Bullet  
 14 Tree  
-
 15 Building Roof  
 20 Building Door  
-
 21 Ranking  
 27 Floating Dead Soldier  
-
 28 Text: Complete  
 29 Text: Mission  
 30 Text: Phase  
 34 Text: Game Over  
-
 37 Box of Grenades  
-
 66 Bird Left  
 67 Bird Right  
 
