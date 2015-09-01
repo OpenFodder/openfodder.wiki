@@ -14,6 +14,8 @@ Sprite Types (field_18 of a sprite)
 30 Text: Phase  
 34 Text: Game Over  
 37 Box of Grenades  
+63 Skidu  
+64 Truck  
 66 Bird Left  
 67 Bird Right  
 
