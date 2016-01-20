@@ -1,5 +1,7 @@
 Sprite Types (field_18 of a sprite)
 
+Its' important to note, that everything in-game, is considered a 'Sprite'. This includes the text 'TRY', 'COMPLETE', 'AGAIN'... They're created by a special function, and have a limited 'life time'
+
 >   
 00 Player  
 02 Grenade  
