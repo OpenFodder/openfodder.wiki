@@ -8,7 +8,7 @@ Each field occupies 2 bytes (1 word)
 **00 00** _01 01_ **02 02** _03 03_ **04 04**
 
 ### Keys
-> 00: Always 007C  
+> 00: Ignored (Appears to have originally been the starting animation, but is forced to 0x7C on SPT load)
 01: Ignored  
 02: Starting X Position  
 03: Starting Y Position  
