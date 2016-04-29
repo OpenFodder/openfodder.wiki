@@ -71,7 +71,7 @@ Its' important to note, that everything in-game, is considered a 'Sprite'. This 
 85 Turret_Missile2_Enemy  
 88 BuildingDoor3  
 89 Explosion2  
-90 OpenCloseDoor
+90 OpenCloseDoor  
 91 Seal_Mine  
 92 Spider_Mine  
 93 Bonus_RankToGeneral  
