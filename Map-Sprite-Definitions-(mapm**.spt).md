@@ -9,7 +9,7 @@ Each field occupies 2 bytes (1 word)
 
 ### Keys
 > 00: Ignored (Originally was the starting animation, but is forced to 0x7C on load)
-01: Ignored  
+01: Ignored   
 02: Starting X Position  
 03: Starting Y Position  
 04: Sprite Type ID  
